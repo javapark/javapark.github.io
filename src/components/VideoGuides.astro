@@ -23,6 +23,16 @@ interface Guide {
 
 const guides: Guide[] = [
   {
+    date: '11.28',
+    tag: '개발 기초',
+    title: '피보나치 30번째 하나에 함수 269만 번 — 재귀가 느린 이유',
+    answer: '같은 계산을 계속 다시 해서 느려요. 구한 답을 적어 두면(메모이제이션) 30번째도 59번이면 끝나요(Chrome 실측).',
+    steps: ['같은 입력이 반복되는지 보기(호출 나무를 몇 단계 그려 보기)', '구한 답은 Map·배열에 적어 두고 꺼내 쓰기(메모이제이션)', '아니면 f(0)부터 위로 반복문(바텀업)'],
+    post: 'https://blog.javapark.kr/fibonacci-recursion-memo/',
+    yt: 'https://youtube.com/shorts/EJaFFiWSA_k',
+    keywords: '재귀 recursion 피보나치 fibonacci 메모이제이션 memoization 동적계획법 dp 코딩테스트 알고리즘 바텀업 콜스택 javascript',
+  },
+  {
     date: '11.27',
     title: '폰 하루 5시간이면, 평생 14년',
     answer: '하루 5시간은 깨어 있는 시간의 3분의 1. 1년이면 76일, 13~80살을 모으면 약 14년이에요.',
