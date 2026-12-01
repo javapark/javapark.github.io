@@ -2,8 +2,9 @@
 import { fetchLatestPosts, formatDate } from '../lib/rss';
 import { tagged } from '../lib/utm';
 
-// 첫 화면(Hero)이 가장 최근 글을 크게 보여 주므로 여기서는 그다음 4편.
-const posts = (await fetchLatestPosts('https://blog.javapark.kr/rss.xml', 5)).slice(1);
+// 첫 화면(Hero)이 가장 최근 글을 크게 보여 주므로 여기서는 그다음 8편(2줄).
+// GA4 기준 '최근 글' 경유 방문의 체류 시간이 가장 길어서(2026-11) 4편 → 8편으로 늘림.
+const posts = (await fetchLatestPosts('https://blog.javapark.kr/rss.xml', 9)).slice(1);
 ---
 
 {
